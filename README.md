@@ -32,14 +32,4 @@ Activity-Based Assessment (ABA) implementation of core Data Structures and Algor
 
 ## Usage
 
-Each problem folder contains `main.c`, `input.txt`, `output.txt`, and its own `README.md`.
-
-Run all programs:
-```bash
-./run_all.sh
-```
-
-Or compile and run an individual program:
-```bash
-gcc main.c -o main && ./main < input.txt
-```
+Each problem folder contains `main.c`, `output.txt`, and its own `README.md`.
