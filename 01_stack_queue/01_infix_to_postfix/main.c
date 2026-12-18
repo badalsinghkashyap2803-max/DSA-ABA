@@ -4,7 +4,6 @@
 #include <ctype.h>
 
 #define MAX 256
-
 static char stack[MAX];
 static int top = -1;
 
